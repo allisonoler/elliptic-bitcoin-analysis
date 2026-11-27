@@ -1,4 +1,6 @@
 pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
 kagglehub>=0.3
 ipykernel>=6
 nbformat>=5
