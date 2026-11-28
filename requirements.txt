@@ -1,6 +1,8 @@
 pandas>=2.2
 numpy>=1.26
 scikit-learn>=1.5
+xgboost>=2.0
+graphviz>=0.20
 kagglehub>=0.3
 ipykernel>=6
 nbformat>=5
